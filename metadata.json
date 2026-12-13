@@ -1,0 +1,6 @@
+{
+  "name": "CalibraLab — Probability Calibration Workbench",
+  "description": "Interactive machine learning workbench for training classifiers, applying Platt scaling and isotonic regression, and evaluating probability calibration with reliability diagrams and Expected Calibration Error.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
